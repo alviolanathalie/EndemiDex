@@ -1,0 +1,2149 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("bg/bg1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #163a2b;
+    color: white;
+    min-height: 100vh;
+}
+
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #024127;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo-icon {
+    font-size: 28px;
+}
+
+.highlight {
+    color: #a3d977;
+}
+
+/* NAV LINKS */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a3d977;
+}
+
+/* SEARCH BOX */
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.search-box input {
+    padding: 12px 15px;
+    border: none;
+    outline: none;
+    width: 220px;
+    font-size: 14px;
+}
+
+.search-box button {
+    padding: 12px 20px;
+    background-color: #a3d977;
+    color: #163a2b;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background-color: #8bc45e;
+}
+
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+/* TAGLINE */
+.tagline {
+    color: #c5ef91;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    -webkit-text-stroke: 0.4px #163a2b;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* MAIN HEADING */
+.hero h1 {
+    font-size: 55px;
+    color: white;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    -webkit-text-stroke: 1.5px #163a2b;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+}
+
+/* GREEN HEADING */
+.hero h1 span {
+    color: #a3d977;
+    -webkit-text-stroke: 1.5px #163a2b;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+}
+
+/* DESCRIPTION */
+.description {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: white;
+    line-height: 1.7;
+    font-size: 17px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9);
+}
+
+
+/* EXPLORE BUTTON */
+.explore-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background-color: #163a2b;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background-color: #2f6847;
+    transform: translateY(-2px);
+}
+
+/* BIRD IMAGE SECTION */
+.bird-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 40px 8%;
+    background-color: #f4f8f3;
+}
+
+/* BIRD CARDS */
+.bird-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.bird-card:hover {
+    transform: translateY(-5px);
+}
+
+/* BIRD IMAGES */
+.bird-card img {
+    width: 50%;
+    height: 100px;
+    object-fit: cover;
+    display: block;
+}
+
+/* BIRD INFORMATION */
+.bird-info {
+    padding: 18px;
+    text-align: center;
+}
+
+.bird-info h3 {
+    color: #163a2b;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.bird-info p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #e8f0e5;
+}
+
+.about-section h2 {
+    color: #163a2b;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    max-width: 650px;
+    margin: auto;
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+
+    .bird-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .search-box input {
+        width: 180px;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+}
+
+@media (max-width: 150px) {
+
+    .bird-section {
+        grid-template-columns: 1fr;
+        padding: 30px 8%;
+    }
+
+    .bird-card img {
+        height: 100px;
+    }
+
+}
+
+
+/* TRANSPARENT BIRD SECTION */
+.bird-section {
+    background-color: transparent;
+}
+
+/* GLASS EFFECT FOR BIRD CARDS */
+.bird-card {
+    background-color: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(5px);
+}
+
+/* MAKE HERO TEXT VISIBLE */
+.hero h1 {
+    color: white;
+}
+
+.hero h1 span {
+    color: #a3d977;
+}
+
+.description {
+    color: white;
+}
+
+.tagline {
+    color: #c5ef91;
+}
+
+
+/* BIRDS PAGE */
+
+.birds-page {
+    padding: 50px 8%;
+}
+
+.birds-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.birds-heading h1 {
+    font-size: 38px;
+    color: white;
+    margin-bottom: 12px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+.birds-heading p {
+    color: white;
+    font-size: 16px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* BIRD CARD GRID */
+
+.bird-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px 0;
+    background-color: transparent;
+}
+
+/* BIRD CARDS */
+
+.bird-card {
+    background-color: rgba(255, 255, 255, 0.94);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+
+.bird-card:hover {
+    transform: translateY(-5px);
+}
+
+/* BIRD INFORMATION */
+
+.bird-info {
+    padding: 22px;
+    text-align: left;
+}
+
+.bird-info h3 {
+    color: #024127;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.bird-info p {
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.bird-info strong {
+    color: #163a2b;
+}
+
+/* NO RESULTS */
+
+.no-results {
+    grid-column: 1 / -1;
+    text-align: center;
+    background: white;
+    color: #163a2b;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .bird-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .bird-section {
+        grid-template-columns: 1fr;
+    }
+
+    .birds-heading h1 {
+        font-size: 28px;
+    }
+}
+
+
+/* =================================
+   BIRDS DATABASE TABLE DESIGN
+================================= */
+
+.database-container {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.20);
+    color: #163a2b;
+    margin-top: 30px;
+}
+
+.database-title {
+    font-size: 25px;
+    color: #024127;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #a3d977;
+    padding-bottom: 12px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.birds-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    min-width: 750px;
+}
+
+.birds-table thead {
+    background-color: #e8f0e5;
+}
+
+.birds-table th {
+    padding: 16px 12px;
+    text-align: left;
+    color: #163a2b;
+    font-size: 14px;
+    border: 1px solid #dce5dd;
+}
+
+.birds-table td {
+    padding: 16px 12px;
+    border: 1px solid #dce5dd;
+    color: #475569;
+    font-size: 14px;
+}
+
+.birds-table tbody tr {
+    transition: 0.2s;
+}
+
+.birds-table tbody tr:hover {
+    background-color: #f1f8ed;
+}
+
+.common-name {
+    font-weight: bold;
+    color: #024127 !important;
+}
+
+.scientific-name {
+    font-style: italic;
+    color: #475569;
+}
+
+.status-label {
+    display: inline-block;
+    background-color: #e4f4d9;
+    color: #24613b;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.description-cell {
+    min-width: 200px;
+    line-height: 1.5;
+}
+
+.no-results {
+    text-align: center;
+    padding: 30px !important;
+    color: #64748b !important;
+}
+
+/* RESPONSIVE TABLE */
+
+@media (max-width: 768px) {
+
+    .birds-page {
+        padding: 30px 5%;
+    }
+
+    .database-container {
+        padding: 15px;
+    }
+
+    .database-title {
+        font-size: 21px;
+    }
+
+}
+
+
+/* =========================================
+   ENDEMIDEX BIRDS DATABASE
+========================================= */
+
+.database-container {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.20);
+    color: #163a2b;
+    margin-top: 30px;
+}
+
+.database-title {
+    font-size: 25px;
+    color: #024127;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #a3d977;
+    padding-bottom: 12px;
+}
+
+
+/* SEARCH AND FILTER */
+
+.bird-filter {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.bird-filter input,
+.bird-filter select {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    background: white;
+}
+
+.bird-filter input {
+    flex: 1;
+    min-width: 180px;
+}
+
+.bird-filter select {
+    min-width: 160px;
+}
+
+.bird-filter input:focus,
+.bird-filter select:focus {
+    border-color: #70a94b;
+}
+
+.filter-btn {
+    background: #024127;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn:hover {
+    background: #2f6847;
+}
+
+.reset-btn {
+    background: #e5e7eb;
+    color: #163a2b;
+    padding: 12px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.reset-btn:hover {
+    background: #d1d5db;
+}
+
+
+/* RESULT COUNT */
+
+.result-count {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+
+/* TABLE */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.birds-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    background: white;
+}
+
+.birds-table thead {
+    background: #e8f0e5;
+}
+
+.birds-table th {
+    padding: 16px 12px;
+    text-align: left;
+    color: #163a2b;
+    font-size: 14px;
+    border: 1px solid #dce5dd;
+}
+
+.birds-table td {
+    padding: 16px 12px;
+    border: 1px solid #dce5dd;
+    color: #475569;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.birds-table tbody tr {
+    transition: 0.2s;
+}
+
+.birds-table tbody tr:hover {
+    background: #f1f8ed;
+}
+
+
+/* COMMON AND SCIENTIFIC NAMES */
+
+.common-name {
+    font-weight: bold;
+    color: #024127 !important;
+}
+
+.scientific-name {
+    font-style: italic;
+    color: #475569;
+}
+
+
+/* CONSERVATION STATUS */
+
+.status-label {
+    display: inline-block;
+    background: #e4f4d9;
+    color: #24613b;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* DESCRIPTION */
+
+.description-cell {
+    min-width: 200px;
+    line-height: 1.6;
+}
+
+
+/* NO RESULTS */
+
+.no-results {
+    text-align: center;
+    padding: 35px !important;
+    color: #64748b !important;
+}
+
+.no-results h3 {
+    color: #024127;
+    margin-bottom: 8px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .birds-page {
+        padding: 30px 5%;
+    }
+
+    .database-container {
+        padding: 15px;
+    }
+
+    .database-title {
+        font-size: 21px;
+    }
+
+    .bird-filter {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .bird-filter input,
+    .bird-filter select,
+    .filter-btn,
+    .reset-btn {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================
+   BIRDS DATABASE - FINAL DESIGN
+========================================= */
+
+.database-container {
+    background: rgba(255, 255, 255, 0.97);
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.20);
+    color: #163a2b;
+}
+
+.database-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.database-title {
+    flex: 1;
+    color: #024127;
+    font-size: 25px;
+    border-bottom: 2px solid #a3d977;
+    padding-bottom: 12px;
+}
+
+.add-btn {
+    background: #168747;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.add-btn:hover {
+    background: #106b36;
+}
+
+/* SEARCH AND FILTERS */
+
+.bird-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.bird-filter input {
+    flex: 1;
+    min-width: 180px;
+}
+
+.bird-filter input,
+.bird-filter select {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    background: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.bird-filter select {
+    min-width: 170px;
+}
+
+.bird-filter input:focus,
+.bird-filter select:focus {
+    border-color: #a3d977;
+}
+
+.filter-btn,
+.reset-btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.filter-btn {
+    background: #024127;
+    color: white;
+}
+
+.filter-btn:hover {
+    background: #2f6847;
+}
+
+.reset-btn {
+    background: #e5e7eb;
+    color: #163a2b;
+}
+
+.reset-btn:hover {
+    background: #cbd5e1;
+}
+
+.result-count {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* TABLE */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.birds-table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+    background: white;
+}
+
+.birds-table thead {
+    background: #e8f0e5;
+}
+
+.birds-table th {
+    padding: 15px 12px;
+    text-align: left;
+    color: #163a2b;
+    border: 1px solid #dce5dd;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.birds-table td {
+    padding: 12px;
+    border: 1px solid #dce5dd;
+    color: #475569;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.birds-table tbody tr {
+    transition: 0.2s;
+}
+
+.birds-table tbody tr:hover {
+    background: #f1f8ed;
+}
+
+/* IMAGE AFTER ID */
+
+.bird-table-image {
+    width: 65px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+.no-image {
+    width: 65px;
+    height: 55px;
+    background: #e8f0e5;
+    color: #64748b;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+}
+
+/* SPECIES INFORMATION */
+
+.common-name {
+    font-weight: bold;
+    color: #024127 !important;
+}
+
+.scientific-name {
+    font-style: italic;
+    color: #475569;
+}
+
+.status-label {
+    display: inline-block;
+    background: #e4f4d9;
+    color: #24613b;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.description-cell {
+    min-width: 180px;
+    line-height: 1.5;
+}
+
+/* EDIT AND DELETE BUTTONS */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.action-buttons form {
+    margin: 0;
+}
+
+.edit-btn,
+.delete-btn {
+    display: inline-block;
+    padding: 9px 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.edit-btn {
+    background: #ffc83d;
+    color: #163a2b;
+}
+
+.edit-btn:hover {
+    background: #e9ae1d;
+}
+
+.delete-btn {
+    background: #e74c3c;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #c9362b;
+}
+
+/* EDIT PAGE */
+
+.edit-container {
+    background: white;
+    color: #163a2b;
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.edit-container h1 {
+    color: #024127;
+    margin-bottom: 25px;
+}
+
+.edit-container label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+.edit-container input,
+.edit-container select,
+.edit-container textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+.edit-container textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.save-btn,
+.cancel-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.save-btn {
+    background: #168747;
+    color: white;
+}
+
+.cancel-btn {
+    background: #e5e7eb;
+    color: #163a2b;
+}
+
+.form-error {
+    color: #c9362b;
+    margin-bottom: 15px;
+}
+
+.no-results {
+    text-align: center;
+    padding: 30px !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .birds-page {
+        padding: 30px 5%;
+    }
+
+    .database-container {
+        padding: 15px;
+    }
+
+    .database-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .bird-filter {
+        flex-direction: column;
+    }
+
+    .bird-filter input,
+    .bird-filter select,
+    .filter-btn,
+    .reset-btn {
+        width: 100%;
+    }
+
+    .edit-container {
+        margin: 25px 5%;
+    }
+
+}
+
+
+/* =====================================
+   ENDEMIDEX BIRDS DATABASE - NEW DESIGN
+===================================== */
+
+.database-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.database-header .database-title {
+    margin-bottom: 0;
+    flex: 1;
+}
+
+/* ADD SPECIES BUTTON */
+.add-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #198754;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: #116b40;
+    transform: translateY(-2px);
+}
+
+/* SEARCH AND FILTER */
+.bird-filter {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.bird-filter input {
+    flex: 1;
+    min-width: 200px;
+    padding: 12px;
+    border: 1px solid #d0d9d1;
+    border-radius: 7px;
+    outline: none;
+}
+
+.bird-filter select {
+    min-width: 160px;
+    padding: 12px;
+    border: 1px solid #d0d9d1;
+    border-radius: 7px;
+    background: white;
+    cursor: pointer;
+}
+
+.filter-btn {
+    padding: 12px 20px;
+    background: #024127;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.filter-btn:hover {
+    background: #17633e;
+}
+
+.reset-btn {
+    padding: 12px 20px;
+    background: #e2e8f0;
+    color: #163a2b;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.reset-btn:hover {
+    background: #cbd5e1;
+}
+
+/* RESULT COUNT */
+.result-count {
+    color: #64748b;
+    font-size: 14px;
+    margin: 18px 0;
+}
+
+/* TABLE */
+.birds-table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+}
+
+.birds-table th {
+    background: #e8f0e5;
+    color: #024127;
+    padding: 15px 12px;
+    text-align: left;
+    border: 1px solid #dce5dd;
+}
+
+.birds-table td {
+    padding: 12px;
+    border: 1px solid #dce5dd;
+    vertical-align: middle;
+}
+
+.birds-table tbody tr:hover {
+    background: #f1f8ed;
+}
+
+/* BIRD IMAGE */
+.image-cell {
+    width: 100px;
+    text-align: center;
+}
+
+.bird-table-image {
+    width: 75px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #e1eadf;
+}
+
+.no-image {
+    width: 75px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e8f0e5;
+    border-radius: 8px;
+    font-size: 25px;
+    margin: auto;
+}
+
+/* BIRD NAMES */
+.common-name {
+    font-weight: bold;
+    color: #024127 !important;
+}
+
+.scientific-name {
+    font-style: italic;
+}
+
+/* STATUS */
+.status-label {
+    display: inline-block;
+    padding: 6px 10px;
+    background: #e4f4d9;
+    color: #24613b;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* ACTION BUTTONS */
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.action-buttons form {
+    margin: 0;
+}
+
+.edit-btn,
+.delete-btn {
+    display: inline-block;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+}
+
+.edit-btn {
+    background: #f0b429;
+}
+
+.edit-btn:hover {
+    background: #d69b13;
+}
+
+.delete-btn {
+    background: #dc3545;
+}
+
+.delete-btn:hover {
+    background: #b52a37;
+}
+
+/* DESCRIPTION */
+.description-cell {
+    min-width: 200px;
+    max-width: 280px;
+    line-height: 1.5;
+}
+
+/* NO RESULTS */
+.no-results {
+    text-align: center;
+    padding: 35px !important;
+    color: #64748b !important;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    .database-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .bird-filter {
+        flex-direction: column;
+    }
+
+    .bird-filter input,
+    .bird-filter select,
+    .filter-btn,
+    .reset-btn {
+        width: 100%;
+    }
+
+    .birds-page {
+        padding: 25px 4%;
+    }
+
+    .database-container {
+        padding: 15px;
+    }
+
+}
+
+
+/* ADD SPECIES BUTTON */
+.add-btn {
+    display: inline-block;
+    padding: 12px 17px;
+    background-color: #198754;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #116b40;
+    transform: translateY(-2px);
+}
+
+/* ACTION COLUMN */
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.action-buttons form {
+    margin: 0;
+}
+
+.edit-btn,
+.delete-btn {
+    display: inline-block;
+    padding: 9px 13px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background-color: #f0b429;
+}
+
+.edit-btn:hover {
+    background-color: #d69b13;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+}
+
+.delete-btn:hover {
+    background-color: #b52a37;
+}
+
+/* IMAGE */
+.bird-table-image {
+    width: 75px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.image-cell {
+    text-align: center;
+}
+
+/* FILTER RESPONSIVENESS */
+.bird-filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.bird-filter input {
+    flex: 1;
+    min-width: 180px;
+}
+
+@media (max-width: 768px) {
+    .bird-filter {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .bird-filter input,
+    .bird-filter select,
+    .bird-filter button,
+    .bird-filter a {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+/* ADMIN LOGIN PAGE */
+
+body:has(.login-container) {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #024127,
+        #17633e,
+        #a3d977
+    );
+}
+
+.login-container {
+    width: 480px;
+    max-width: 90%;
+    padding: 50px;
+    background: #000000;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+}
+
+.login-container h1 {
+    text-align: center;
+    color: #024127;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.login-container p {
+    text-align: center;
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.login-container label {
+    display: block;
+    margin: 20px 0 10px;
+    color: #024127;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 9px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.login-container input:focus {
+    border-color: #17633e;
+    box-shadow: 0 0 5px rgba(2, 65, 39, 0.25);
+}
+
+.login-submit {
+    width: 100%;
+    padding: 16px;
+    margin-top: 28px;
+    background: #024127;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-submit:hover {
+    background: #17633e;
+}
+
+.login-error {
+    background: #ffe5e5;
+    color: #c62828 !important;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 15px !important;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #024127;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.back-home:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+    .login-container {
+        padding: 30px 24px;
+    }
+
+    .login-container h1 {
+        font-size: 27px;
+    }
+}
+
+
+/* =================================
+   ENDEMIDEX ADD SPECIES MODAL
+================================= */
+
+.modal-content {
+    background: #ffffff;
+    width: 700px;
+    max-width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 35px;
+    border-radius: 18px;
+    position: relative;
+    box-sizing: border-box;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.2);
+}
+
+/* HEADER */
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid #e5eae5;
+    padding-bottom: 22px;
+    margin-bottom: 25px;
+}
+
+.modal-tag {
+    display: inline-block;
+    color: #4c8c50;
+    background: #edf6e9;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.modal-header h2 {
+    color: #024127;
+    font-size: 27px;
+    margin: 12px 0 5px;
+}
+
+.modal-header p {
+    color: #777;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* CLOSE BUTTON */
+
+.close-modal {
+    border: none;
+    background: #f1f4f1;
+    color: #555;
+    font-size: 27px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* SECTION TITLES */
+
+.form-section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #024127;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 25px 0 17px;
+}
+
+.form-section-title span {
+    background: #e8f3e5;
+    color: #367344;
+    padding: 7px 10px;
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+/* FORM GRID */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+.form-group label {
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #dce3dc;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #4c8c50;
+    box-shadow: 0 0 0 3px rgba(76,140,80,0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group small {
+    color: #888;
+    font-size: 11px;
+}
+
+/* ADD SPECIES MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.modal-content {
+    background-color: white;
+    width: 700px;
+    max-width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+
+    padding: 35px;
+    border-radius: 18px;
+
+    position: relative;
+    box-sizing: border-box;
+}
+
+
+/* ORGANIZED ADD SPECIES MODAL */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999999;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.modal-content {
+    background: #011907;
+    width: 750px;
+    max-width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 30px;
+    border-radius: 16px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+}
+
+.modal-header h2 {
+    color: #024127;
+    font-size: 25px;
+    margin: 0 0 7px;
+}
+
+.modal-header p {
+    color: #777;
+    font-size: 14px;
+    margin: 0;
+}
+
+.close-modal {
+    font-size: 30px;
+    color: #777;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.close-modal:hover {
+    color: #024127;
+}
+
+.form-section {
+    margin-bottom: 25px;
+}
+
+.form-section h3 {
+    color: #024127;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5ddd8;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    box-sizing: border-box;
+    outline: none;
+    background: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #247a4c;
+    box-shadow: 0 0 0 3px rgba(36, 122, 76, 0.12);
+}
+
+.form-group textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    border-top: 1px solid #e5e5e5;
+    padding-top: 20px;
+    margin-top: 10px;
+}
+
+.cancel-btn,
+.save-btn {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    background: #051c01;
+    color: #444;
+}
+
+.save-btn {
+    background: #024127;
+    color: rgb(2, 32, 1);
+}
+
+.save-btn:hover {
+    background: #03613a;
+}
+
+.cancel-btn:hover {
+    background: #dddddd;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 600px) {
+    .modal-content {
+        padding: 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full-width {
+        grid-column: auto;
+    }
+
+    .modal-header h2 {
+        font-size: 21px;
+    }
+}
+
+
+
+/* =====================================
+   ENDEMIDEX ABOUT PAGE
+===================================== */
+
+.about-hero {
+    min-height: 420px;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(rgba(0, 35, 18, .78), rgba(0, 35, 18, .78)),
+                url("bg/bg1.jpg") center/cover no-repeat;
+}
+
+.hero-label,
+.section-label {
+    color: #39804d;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero-label {
+    color: #c5e8a8;
+}
+
+.about-hero h1 {
+    color: white;
+    font-size: clamp(36px, 5vw, 58px);
+    margin: 18px 0;
+}
+
+.about-hero h1 span {
+    color: #a3d977;
+}
+
+.about-hero > p:not(.hero-label) {
+    max-width: 600px;
+    color: white;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.about-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #a3d977;
+    color: #123b26;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+.about-button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* CONTENT SECTIONS */
+
+.about-section {
+    padding: 85px 7%;
+    background: #ffffff;
+}
+
+.about-section.alternate {
+    background: #f2f7f1;
+}
+
+.about-row {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.about-row.reverse {
+    flex-direction: row-reverse;
+}
+
+/* TEXT */
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    color: #024127;
+    font-size: 34px;
+    line-height: 1.3;
+    margin: 15px 0 20px;
+}
+
+.about-text p {
+    color: #4b5563;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.source-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #17633e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.source-link:hover {
+    text-decoration: underline;
+}
+
+/* IMAGES */
+
+.about-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .12);
+}
+
+/* MISSION */
+
+.mission-section {
+    padding: 90px 20px;
+    background: #eaf3e8;
+    text-align: center;
+}
+
+.mission-card {
+    max-width: 750px;
+    margin: auto;
+}
+
+.mission-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.mission-card h2 {
+    color: #024127;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.mission-card p {
+    color: #4b5563;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* FOOTER */
+
+.about-footer {
+    padding: 40px 20px;
+    background: #024127;
+    color: white;
+    text-align: center;
+}
+
+.about-footer h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.about-footer p {
+    line-height: 1.8;
+}
+
+.about-footer .copyright {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #cbd5ce;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .about-hero {
+        min-height: 350px;
+        padding: 70px 20px;
+    }
+
+    .about-section {
+        padding: 55px 22px;
+    }
+
+    .about-row,
+    .about-row.reverse {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .about-text {
+        width: 100%;
+    }
+
+    .about-text h2 {
+        font-size: 28px;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 260px;
+    }
+
+    .mission-section {
+        padding: 65px 22px;
+    }
+}
+
+.bird-table-image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+/* SOURCE LINK */
+
+.source-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #267548;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.source-link:hover {
+    color: #a3d977;
+    text-decoration: underline;
+}

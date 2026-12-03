@@ -1,0 +1,10 @@
+<?php
+session_start();
+
+if (empty($_SESSION['admin_logged_in'])) {
+
+    header("Location: log_in.php");
+    exit;
+
+}
+?>
